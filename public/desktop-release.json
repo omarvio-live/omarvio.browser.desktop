@@ -1,17 +1,17 @@
 {
   "repo": "omarvio-live/omarvio.browser.desktop",
   "releaseTag": "desktop-latest",
-  "version": "2.0.26",
-  "versionCode": 26,
+  "version": "2.0.28",
+  "versionCode": 28,
   "releaseUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/tag/desktop-latest",
-  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.26-win-x64.exe",
-  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.26-linux-x86_64.AppImage",
-  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.26-linux-amd64.deb",
-  "sha256": {
-    "OMARVIO-BROWSER-2.0.26-win-x64.exe": "b311241eedca5b4a7c4f6f6b415a49bbf2faa6273e29c7e0f31208066b1233b3",
-    "OMARVIO-BROWSER-2.0.26-linux-x86_64.AppImage": "0ba12735d9f14d840cf414a8b94dd7dab6c1d3d6eac4d473f8ec702ed28efb3f",
-    "OMARVIO-BROWSER-2.0.26-linux-amd64.deb": "618d0448d5a14b233d543276a0a6a4cb66191d9feb3352ff2ee4c70e6a005a3d"
-  },
+  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.28-win-x64.exe",
+  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.28-linux-x86_64.AppImage",
+  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.28-linux-amd64.deb",
   "host": "github-releases",
-  "updatedAt": "2026-11-29T17:27:31.256Z"
+  "updatedAt": "2026-12-02T14:23:40.466Z",
+  "sha256": {
+    "OMARVIO-BROWSER-2.0.28-win-x64.exe": "6b2c1c6aea81a7a891b14f2bd00018a672f4ae1b6aed24e7c47297171e473179",
+    "OMARVIO-BROWSER-2.0.28-linux-x86_64.AppImage": "1f09d2bf315835eab9eba398d6047131b27df6dafb9a742348b61381abbd60d6",
+    "OMARVIO-BROWSER-2.0.28-linux-amd64.deb": "016b480ff158f15805ac868a8477f2d056630cb3bbe8e35f6af1ce34d21ed0b1"
+  }
 }
