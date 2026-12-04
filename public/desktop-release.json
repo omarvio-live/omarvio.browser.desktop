@@ -8,10 +8,10 @@
   "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.32-linux-x86_64.AppImage",
   "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.32-linux-amd64.deb",
   "sha256": {
-    "OMARVIO-BROWSER-2.0.32-win-x64.exe": "6de0ad44e6d7f2d1f4bd7ca2d7bda351d514c251c917d39772e735d780f890fa",
-    "OMARVIO-BROWSER-2.0.32-linux-x86_64.AppImage": "14c75b6ccfb74afbfdf8f893f04b78df2ea64f93400c54e31e21ef2cb9462e13",
-    "OMARVIO-BROWSER-2.0.32-linux-amd64.deb": "42efe71fb9dd60f598279ea44f5011cba2a955d69064f9fb6e20e4f3fc3c08ff"
+    "OMARVIO-BROWSER-2.0.32-win-x64.exe": "78435551a4c0d0e91821408f2ac44e2347f0ea42e36350f851997c02c15cc686",
+    "OMARVIO-BROWSER-2.0.32-linux-x86_64.AppImage": "ebdbfab3319a00aa916e20b7081edf59c836ba086f6206ed4c624af3967086a6",
+    "OMARVIO-BROWSER-2.0.32-linux-amd64.deb": "923cc4239aba3bc76eb21ce88439333d73618713e80aebe260a4cfba1b259ed9"
   },
   "host": "github-releases",
-  "updatedAt": "2026-12-04T03:51:32.127Z"
+  "updatedAt": "2026-12-04T04:08:27.603Z"
 }
