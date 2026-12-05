@@ -27,17 +27,17 @@
 
 ---
 
-## Official Downloads & Unified Version (`v2.0.32` · `versionCode 32`)
+## Official Downloads & Unified Version (`v2.0.33` · `versionCode 33`)
 
 All platforms are synchronized from a single binding manifest (`omarvio.binding.json`) to ensure identical security, privacy rules, and feature parity:
 
 | Platform | Package / Architecture | Official Verified Link |
 | :--- | :--- | :--- |
 | **Web PWA (All Devices)** | React + Vite + Service Worker | [https://omarvio-browser.pages.dev](https://omarvio-browser.pages.dev) |
-| **Android APK (Universal)** | `com.omarvio.browser` (`v2.0.32` · Code `32`) | [Direct Download `omarvio-browser.apk`](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest/download/omarvio-browser.apk) · [Release Page](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest) |
-| **Windows PC (`x64`)** | NSIS Installer (`OMARVIO-BROWSER-2.0.32-win-x64.exe`) | [Direct Download Windows `.exe`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.32-win-x64.exe) |
-| **Linux Universal (`x86_64`)** | Portable `AppImage` (`OMARVIO-BROWSER-2.0.32-linux-x86_64.AppImage`) | [Direct Download Linux `.AppImage`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.32-linux-x86_64.AppImage) |
-| **Linux Debian / Ubuntu** | `.deb` Package (`OMARVIO-BROWSER-2.0.32-linux-amd64.deb`) | [Direct Download Linux `.deb`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.32-linux-amd64.deb) |
+| **Android APK (Universal)** | `com.omarvio.browser` (`v2.0.33` · Code `33`) | [Direct Download `omarvio-browser.apk`](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest/download/omarvio-browser.apk) · [Release Page](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest) |
+| **Windows PC (`x64`)** | NSIS Installer (`OMARVIO-BROWSER-2.0.33-win-x64.exe`) | [Direct Download Windows `.exe`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.33-win-x64.exe) |
+| **Linux Universal (`x86_64`)** | Portable `AppImage` (`OMARVIO-BROWSER-2.0.33-linux-x86_64.AppImage`) | [Direct Download Linux `.AppImage`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.33-linux-x86_64.AppImage) |
+| **Linux Debian / Ubuntu** | `.deb` Package (`OMARVIO-BROWSER-2.0.33-linux-amd64.deb`) | [Direct Download Linux `.deb`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.33-linux-amd64.deb) |
 | **Public Open-Source Audit** | Verified Open Client & Native Shell Source | [https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source) |
 
 ---
@@ -71,7 +71,7 @@ All platforms are synchronized from a single binding manifest (`omarvio.binding.
 
 ## Cryptographic Integrity & Certificate Verification
 
-- **Single Binding Manifest:** [`omarvio.binding.json`](./omarvio.binding.json) (`version: 2.0.32`, `versionCode: 32`, `packageName: com.omarvio.browser`)
+- **Single Binding Manifest:** [`omarvio.binding.json`](./omarvio.binding.json) (`version: 2.0.33`, `versionCode: 33`, `packageName: com.omarvio.browser`)
 - **Company & Brand Single Source of Truth:** [`src/config/companyProfile.ts`](./src/config/companyProfile.ts)
 - **Android APK Manifest & Checksum:** [`public/apk-release.json`](./public/apk-release.json)
 - **Desktop Manifest & Checksums:** [`public/desktop-release.json`](./public/desktop-release.json)
