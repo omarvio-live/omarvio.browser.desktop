@@ -1,17 +1,17 @@
 {
   "repo": "omarvio-live/omarvio.browser.desktop",
   "releaseTag": "desktop-latest",
-  "version": "2.0.32",
-  "versionCode": 32,
+  "version": "2.0.33",
+  "versionCode": 33,
   "releaseUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/tag/desktop-latest",
-  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.32-win-x64.exe",
-  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.32-linux-x86_64.AppImage",
-  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.32-linux-amd64.deb",
-  "sha256": {
-    "OMARVIO-BROWSER-2.0.32-win-x64.exe": "a37ef1de9319db55efbf3ac5952e2e330429b9681b928a112093237d418439a0",
-    "OMARVIO-BROWSER-2.0.32-linux-x86_64.AppImage": "eab774b4eab32c93d18965b85a49863ed19340553118ddc6d9e20fcbb6ddc284",
-    "OMARVIO-BROWSER-2.0.32-linux-amd64.deb": "259159aeb7ec63f876ee794ac78a4ba419076fba9b306a74fae21f50ad072e46"
-  },
+  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.33-win-x64.exe",
+  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.33-linux-x86_64.AppImage",
+  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.33-linux-amd64.deb",
   "host": "github-releases",
-  "updatedAt": "2026-12-04T18:51:52.154Z"
+  "updatedAt": "2026-12-05T13:18:15.582Z",
+  "sha256": {
+    "OMARVIO-BROWSER-2.0.33-win-x64.exe": "afc1dcf0037a7253b9973cac2a89931a7df6e5a70117779abf38d344570aac82",
+    "OMARVIO-BROWSER-2.0.33-linux-x86_64.AppImage": "ea5b2a3fb8c028fdc79074c1d2d0264e376723c0c96cd2bf033eb20f7fe70a3a",
+    "OMARVIO-BROWSER-2.0.33-linux-amd64.deb": "64115cf128828d55a1e55780479027f903cac7a658a1a32fe34aecc6f60dbe72"
+  }
 }
