@@ -1,17 +1,17 @@
 {
   "repo": "omarvio-live/omarvio.browser.desktop",
   "releaseTag": "desktop-latest",
-  "version": "2.0.33",
-  "versionCode": 33,
+  "version": "2.0.34",
+  "versionCode": 34,
   "releaseUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/tag/desktop-latest",
-  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.33-win-x64.exe",
-  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.33-linux-x86_64.AppImage",
-  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.33-linux-amd64.deb",
-  "sha256": {
-    "OMARVIO-BROWSER-2.0.33-win-x64.exe": "7df2bcefecc5d109a44a411000ae47c10aada876bd61635ec5c0bd006240a3db",
-    "OMARVIO-BROWSER-2.0.33-linux-x86_64.AppImage": "3b6bb32af67ca662e1eac80610526465c0a09b6dac36c323400afa301f5e3f37",
-    "OMARVIO-BROWSER-2.0.33-linux-amd64.deb": "8288959db7d221878e7e1e1d2eaf599d4b681f0fa86233860b11b4c2f3c51a4a"
-  },
+  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.34-win-x64.exe",
+  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.34-linux-x86_64.AppImage",
+  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.34-linux-amd64.deb",
   "host": "github-releases",
-  "updatedAt": "2026-12-05T13:36:53.972Z"
+  "updatedAt": "2026-12-07T21:07:52.234Z",
+  "sha256": {
+    "OMARVIO-BROWSER-2.0.34-win-x64.exe": "0149485cf4a85e531f3b8d4fae57b3d668530255bb33a81ea0dd5b965ac14614",
+    "OMARVIO-BROWSER-2.0.34-linux-x86_64.AppImage": "8de9e76d2436495a540065efe5efc2b4de81ed20cc116834fbc678026639ccfb",
+    "OMARVIO-BROWSER-2.0.34-linux-amd64.deb": "3dee92cfc2e511e40bfd2a8baf73289a77101adb50793a0119967f6782a2b59b"
+  }
 }
