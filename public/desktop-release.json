@@ -1,17 +1,17 @@
 {
   "repo": "omarvio-live/omarvio.browser.desktop",
   "releaseTag": "desktop-latest",
-  "version": "2.0.34",
-  "versionCode": 34,
+  "version": "2.0.35",
+  "versionCode": 35,
   "releaseUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/tag/desktop-latest",
-  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.34-win-x64.exe",
-  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.34-linux-x86_64.AppImage",
-  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.34-linux-amd64.deb",
-  "sha256": {
-    "OMARVIO-BROWSER-2.0.34-win-x64.exe": "8f0710c5a37fc6e11691a2b816ea9ee922c9afb988b95495fcfce6dee0eaceea",
-    "OMARVIO-BROWSER-2.0.34-linux-x86_64.AppImage": "173330a152053b8c7debbf8cb31ba6ea5af06c2c0062200dd8dac4fd3f805ff5",
-    "OMARVIO-BROWSER-2.0.34-linux-amd64.deb": "fe8c74e1199d931239f84fea628c957c47b2493eee6a02c20ee0f13abeadf470"
-  },
+  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.35-win-x64.exe",
+  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.35-linux-x86_64.AppImage",
+  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.35-linux-amd64.deb",
   "host": "github-releases",
-  "updatedAt": "2026-12-08T12:13:51.879Z"
+  "updatedAt": "2026-12-08T12:40:36.218Z",
+  "sha256": {
+    "OMARVIO-BROWSER-2.0.35-win-x64.exe": "55739d6d454c31f86f3382cf6cd954c715c3c48f9fa1e4cd961034cba56a313b",
+    "OMARVIO-BROWSER-2.0.35-linux-x86_64.AppImage": "22a29aa3bc9d7d363977f70e3c2bd15252e18d68a1eb90b13dd4093ad25a3941",
+    "OMARVIO-BROWSER-2.0.35-linux-amd64.deb": "8cc4e5242fd859dea6dfd845bb850725972083ed9517e9bd0481f1440dd611d8"
+  }
 }
