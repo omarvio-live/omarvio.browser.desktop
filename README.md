@@ -6,7 +6,7 @@
   <img src="public/assets/omarvio-search-logo.png" alt="OMARVIO BROWSER Emblem" width="88" />
 </p>
 
-<h1 align="center">OMARVIO BROWSER — Global Edition (v2.0.32)</h1>
+<h1 align="center">OMARVIO BROWSER — Global Edition (v2.0.37)</h1>
 
 <p align="center">
   <strong>"My Phone, My Data – Why Surrender It To Others!"</strong><br />
@@ -27,17 +27,17 @@
 
 ---
 
-## Official Downloads & Unified Version (`v2.0.37` · `versionCode 37`)
+## Official Downloads & Unified Version (`v2.0.38` · `versionCode 38`)
 
 All platforms are synchronized from a single binding manifest (`omarvio.binding.json`) to ensure identical security, privacy rules, and feature parity:
 
 | Platform | Package / Architecture | Official Verified Link |
 | :--- | :--- | :--- |
 | **Web PWA (All Devices)** | React + Vite + Service Worker | [https://omarvio-browser.pages.dev](https://omarvio-browser.pages.dev) |
-| **Android APK (Universal)** | `com.omarvio.browser` (`v2.0.37` · Code `37`) | [Direct Download `omarvio-browser.apk`](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest/download/omarvio-browser.apk) · [Release Page](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest) |
-| **Windows PC (`x64`)** | NSIS Installer (`OMARVIO-BROWSER-2.0.37-win-x64.exe`) | [Direct Download Windows `.exe`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.37-win-x64.exe) |
-| **Linux Universal (`x86_64`)** | Portable `AppImage` (`OMARVIO-BROWSER-2.0.37-linux-x86_64.AppImage`) | [Direct Download Linux `.AppImage`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.37-linux-x86_64.AppImage) |
-| **Linux Debian / Ubuntu** | `.deb` Package (`OMARVIO-BROWSER-2.0.37-linux-amd64.deb`) | [Direct Download Linux `.deb`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.37-linux-amd64.deb) |
+| **Android APK (Universal)** | `com.omarvio.browser` (`v2.0.38` · Code `38`) | [Direct Download `omarvio-browser.apk`](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest/download/omarvio-browser.apk) · [Release Page](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest) |
+| **Windows PC (`x64`)** | NSIS Installer (`OMARVIO-BROWSER-2.0.38-win-x64.exe`) | [Direct Download Windows `.exe`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.38-win-x64.exe) |
+| **Linux Universal (`x86_64`)** | Portable `AppImage` (`OMARVIO-BROWSER-2.0.38-linux-x86_64.AppImage`) | [Direct Download Linux `.AppImage`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.38-linux-x86_64.AppImage) |
+| **Linux Debian / Ubuntu** | `.deb` Package (`OMARVIO-BROWSER-2.0.38-linux-amd64.deb`) | [Direct Download Linux `.deb`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.38-linux-amd64.deb) |
 | **Public Open-Source Audit** | Verified Open Client & Native Shell Source | [https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source) |
 
 ---
@@ -47,8 +47,8 @@ All platforms are synchronized from a single binding manifest (`omarvio.binding.
 1. **100% On-Device Data Ownership:** Zero telemetry SDKs, zero central user database, and zero behavioral profiling. Tabs, history, bookmarks, downloads, and the PIN/Biometric Encrypted Vault remain strictly on the user's device.
 2. **20 Worldwide Languages (Instant Switching):** English (`en`) is the default interface language, with built-in instant localization across Bengali, Hindi, Arabic (RTL), Spanish, French, German, Portuguese, Russian, Japanese, Korean, Chinese, Turkish, Indonesian, Urdu, Italian, Vietnamese, Thai, Malay, and Persian.
 3. **Ad, Tracker, Phishing & HTTPS-Only Shield:** EasyList, EasyPrivacy, Privacy Badger heuristics, tracking-parameter stripping (`utm_*`, `fbclid`, `gclid`), and automatic HTTPS upgrades run before pages finish loading, with cache-invalidation control in Performance settings.
-4. **Multi-Source Search + Global Platforms:** Direct privacy-first access across Google, DuckDuckGo, Brave, Bing, Wikipedia, YouTube, GitHub, plus 1-tap access to leading productivity and AI web tools.
-5. **Reader Mode, Hands-Free Audio & Panic Wipe:** Clean distraction-free reading, audio playback, native system Share, Back navigation parity, and 1-tap Panic Wipe across Web PWA, Android APK, and Windows/Linux Desktop.
+4. **Cross-Platform Parity (`v2.0.37` · Phase 1 Complete):** Per-site JavaScript/Popup/Tracker/Cookie/Fingerprint isolation, native Chromium Find-in-Page match counters, real network-level Slow-Net Data Saver, real GPU hardware compositing, live community AdBlock rule counts, CSP-safe Page Translation, persistent IndexedDB offline downloads, and real-time RAM/CPU/Battery telemetry across Web PWA, Desktop, and Android.
+5. **Multi-Source Search & Productivity:** Direct privacy-first access across Google, DuckDuckGo, Brave, Bing, Wikipedia, YouTube, GitHub, Reader Mode (live `WebContentsView` extraction), Auto-Scroll, Night Shield, native Share, Back navigation, and 1-tap Panic Wipe.
 
 ---
 
@@ -71,7 +71,7 @@ All platforms are synchronized from a single binding manifest (`omarvio.binding.
 
 ## Cryptographic Integrity & Certificate Verification
 
-- **Single Binding Manifest:** [`omarvio.binding.json`](./omarvio.binding.json) (`version: 2.0.37`, `versionCode: 37`, `packageName: com.omarvio.browser`)
+- **Single Binding Manifest:** [`omarvio.binding.json`](./omarvio.binding.json) (`version: 2.0.38`, `versionCode: 38`, `packageName: com.omarvio.browser`)
 - **Company & Brand Single Source of Truth:** [`src/config/companyProfile.ts`](./src/config/companyProfile.ts)
 - **Android APK Manifest & Checksum:** [`public/apk-release.json`](./public/apk-release.json)
 - **Desktop Manifest & Checksums:** [`public/desktop-release.json`](./public/desktop-release.json)
@@ -91,6 +91,8 @@ All platforms are synchronized from a single binding manifest (`omarvio.binding.
 
 ## Documentation, Policies & Official Helpline
 
+- **[Development Roadmap (20-Point Zero-Cost Plan)](./ROADMAP.md)**
+- **[Release Changelog (`v2.0.37`)](./CHANGELOG.md)**
 - **[Simple User Guide](https://omarvio-browser.pages.dev/guide.html)** · [`GUIDE.md`](./GUIDE.md)
 - **[Data Protection & Privacy Policy](https://omarvio-browser.pages.dev/privacy.html)** · [`PRIVACY.md`](./PRIVACY.md)
 - **[Terms & Conditions (Anti-Reverse-Engineering Policy)](https://omarvio-browser.pages.dev/terms.html)** · [`TERMS.md`](./TERMS.md)
