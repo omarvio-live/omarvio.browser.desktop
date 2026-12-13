@@ -1,17 +1,17 @@
 {
   "repo": "omarvio-live/omarvio.browser.desktop",
   "releaseTag": "desktop-latest",
-  "version": "2.0.35",
-  "versionCode": 35,
+  "version": "2.0.36",
+  "versionCode": 36,
   "releaseUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/tag/desktop-latest",
-  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.35-win-x64.exe",
-  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.35-linux-x86_64.AppImage",
-  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.35-linux-amd64.deb",
-  "sha256": {
-    "OMARVIO-BROWSER-2.0.35-win-x64.exe": "c039102f4c94169f322c753da686ce2a7e888680894446beda1aa42314943e7a",
-    "OMARVIO-BROWSER-2.0.35-linux-x86_64.AppImage": "2fe41a36dc3859c91b2ec523f857fee0fa3d61bc486c1ecb7e6a540f666e8b5f",
-    "OMARVIO-BROWSER-2.0.35-linux-amd64.deb": "b5f97bd299a98059f8317cfacafdaea3b351d54a0630fa8a839b11cf2c2f62f4"
-  },
+  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.36-win-x64.exe",
+  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.36-linux-x86_64.AppImage",
+  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.36-linux-amd64.deb",
   "host": "github-releases",
-  "updatedAt": "2026-12-11T18:56:11.067Z"
+  "updatedAt": "2026-12-13T01:29:41.180Z",
+  "sha256": {
+    "OMARVIO-BROWSER-2.0.36-win-x64.exe": "505997b198e89838bf65d731048a97626c3f79950426286bdd3c4489ba0568af",
+    "OMARVIO-BROWSER-2.0.36-linux-x86_64.AppImage": "bf3f31fb7feca48888dbb1fdee0e5c52852c47981429c31085083cdb0d8d44a2",
+    "OMARVIO-BROWSER-2.0.36-linux-amd64.deb": "f5c9bae17c795134246496e8f0ad58d2a46987884e254e722859939eb4b73780"
+  }
 }
