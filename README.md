@@ -6,11 +6,11 @@
   <img src="public/assets/omarvio-search-logo.png" alt="OMARVIO BROWSER Emblem" width="88" />
 </p>
 
-<h1 align="center">OMARVIO BROWSER — Global Edition (v2.0.40)</h1>
+<h1 align="center">OMARVIO BROWSER — Global Edition (v2.0.42)</h1>
 
 <p align="center">
   <strong>"My Phone, My Data – Why Surrender It To Others!"</strong><br />
-  Zero User Profiling · Zero Central Browsing Database · 18 On-Device Privacy &amp; Tracker Shields · Android, Windows, Linux &amp; Web Preview Hub
+  100% Zero-Server Architecture · Zero Central Browsing Database · 28 On-Device Privacy &amp; Tracker Shields · Built-In 1-Click Live Privacy Self-Test
 </p>
 
 <p align="center">
@@ -27,127 +27,96 @@
 
 ---
 
-> **Important Transparency Notice (Web Preview vs. Native Apps):**  
-> The **Web version (`omarvio-browser.pages.dev`)** acts as our live client-side preview, privacy tools suite, documentation hub, and official download portal. Because standard web browsers (Chrome, Safari, Edge) sandbox web tabs and restrict cross-origin network/DNS/WebRTC control, **full 100% on-device network blocking, DoH, CNAME protection, and direct zero-proxy browsing run inside the official Android APK and Windows/Linux Desktop apps**.
+> **Important Transparency Notice (Zero-Server Web Preview vs. Native Apps):**  
+> The **Web version (`omarvio-browser.pages.dev`)** is a **100% static Zero-Server client-side preview, privacy toolkit, and official release download portal** (zero Cloudflare proxies, zero KV/D1 databases, zero telemetry servers). Because standard web browsers (Chrome, Safari, Edge) sandbox cross-origin tabs, **all 28 on-device network blocking, `document-start` subframe, DoH, CNAME, bounce-tracking eviction, and direct zero-proxy shields run natively inside the official Android APK and Windows/Linux Desktop apps**.
 
 ---
 
-## Official Downloads & Unified Version (`v2.0.40` · `versionCode 40`)
+## Official Downloads & Unified Version (`v2.0.42` · `versionCode 42`)
 
 All platforms are synchronized from a single binding manifest (`omarvio.binding.json`):
 
 | Platform | Role & Engine | Official Verified Link |
 | :--- | :--- | :--- |
-| **Android APK (Primary Mobile)** | Kotlin + Pooled Chromium `WebView` + Native `AdBlockEngine` | [Direct Download `omarvio-browser.apk`](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest/download/omarvio-browser.apk) · [Release Page](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest) |
-| **Windows PC (`x64`)** | Native Electron `WebContentsView` + `webRequest` Shields | [Direct Download Windows `.exe`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.40-win-x64.exe) |
-| **Linux Universal (`x86_64`)** | Portable `AppImage` (`WebContentsView` + Native Shields) | [Direct Download Linux `.AppImage`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.40-linux-x86_64.AppImage) |
-| **Linux Debian / Ubuntu** | `.deb` Package (`OMARVIO-BROWSER-2.0.40-linux-amd64.deb`) | [Direct Download Linux `.deb`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.40-linux-amd64.deb) |
-| **Web PWA (Preview & Tools)** | React + Vite + Service Worker + IndexedDB Offline Tools | [https://omarvio-browser.pages.dev](https://omarvio-browser.pages.dev) |
-| **Public Open-Source Audit** | Open Client, Shields, Android & Desktop Source + Roadmap | [https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source) |
+| **Android APK (Primary Mobile)** | Kotlin + Pooled Chromium `WebView` + `WebViewCompat.addDocumentStartJavaScript` + `AdBlockEngine` | [Direct Download `omarvio-browser.apk`](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest/download/omarvio-browser.apk) · [Release Page](https://github.com/omarvio-live/omarvio.browser.apk/releases/latest) |
+| **Windows PC (`x64`)** | Native Electron `WebContentsView` + `webRequest` + Early Preload Shields | [Direct Download Windows `.exe`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.42-win-x64.exe) |
+| **Linux Universal (`x86_64`)** | Portable `AppImage` (`WebContentsView` + 28 Native Shields) | [Direct Download Linux `.AppImage`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.42-linux-x86_64.AppImage) |
+| **Linux Debian / Ubuntu** | `.deb` Package (`OMARVIO-BROWSER-2.0.42-linux-amd64.deb`) | [Direct Download Linux `.deb`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.42-linux-amd64.deb) |
+| **Web PWA (Zero-Server Hub)** | Static React + Vite + Service Worker + IndexedDB Offline Tools | [https://omarvio-browser.pages.dev](https://omarvio-browser.pages.dev) |
+| **Public Open-Source Audit** | Zero-Stub Open Client, Search Core, 28 Shields, EXIF Stripper, Android & Desktop Source | [https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source) |
 
 ---
 
-## 4-Part Structured Architecture & Roadmap Division
+## 4-Part Master Architecture Status (`v2.0.42` — Parts 1–4 Complete)
 
-To ensure total clarity, zero exaggeration, and verifiable open-source progress, OMARVIO BROWSER divides its engineering and documentation into **4 clear parts** (full roadmap details in [`ROADMAP.md`](./ROADMAP.md)):
+Full engineering breakdown is documented in [`ROADMAP.md`](./ROADMAP.md):
 
-| Division | Purpose & Scope |
+| Division | Verified Status (`v2.0.42`) |
 | :--- | :--- |
-| **Part 1 — Live Documentation & Honest Client Presentation** | Keeps every policy, feature guide, and platform capability statement strictly aligned with what is verified in code today—never claiming unbuilt features as live. |
-| **Part 2 — Transparent, Bug-Free Open-Source Codebase** | Keeps client UI, privacy rules, Android Kotlin shell, Desktop Electron shell, and roadmap auditable line by line; `v2.0.41` removes remaining search stubs and strict release build locks for external auditors. |
-| **Part 3 — Dedicated Security, Privacy & Anti-Tracking Stack** | Uses permissive open-source filter lists and client-side defenses across Web, Desktop, and Android today, and advances to 28+ Brave-surpassing shields in `v2.0.41`. |
-| **Part 4 — Unified Web Preview & Zero-Server Native Ecosystem** | Preserves the Web interface as a fast live preview, utility toolkit, and download center while running full direct browsing inside Android/Desktop—and phasing out all optional Cloudflare edge helpers in `v2.0.41`. |
+| **Part 1 — Live Documentation & Honest Client Presentation** | **Completed & Synced:** Every policy, UI drawer, HTML legal page, and capability table aligns 100% with verified runtime code. |
+| **Part 2 — Transparent, Bug-Free Open-Source Codebase** | **Completed:** Zero-stub source (`smartSearchCore.ts` + 28 shields), permissive [`NOTICE`](./NOTICE), unblocked auditor compilation (`./gradlew assembleDebug`/`assembleRelease` & Desktop builds), SLSA provenance, and `npm run verify:audit`. |
+| **Part 3 — 28-Layer Privacy & Anti-Tracking Stack** | **Completed (`v2.0.42`):** Runs 8 filter lists (including AdGuard & Regional) with uBO syntax matching, `document-start` subframe injection, anti-adblock `##+js` defuser, bounce-tracking eviction, lossless binary JPEG/PNG EXIF stripping, `OffscreenCanvas`/`DOMRect`/hardware normalization, and built-in **1-Click Live Privacy Self-Test**. |
+| **Part 4 — 100% Zero-Server Web Hub & Native Ecosystem** | **Completed (`v2.0.42`):** Purged `functions/`, `d1/`, `OMARVIO_KV`, server Gemini AI SDK, and all server/proxy/admin endpoints. Web, Android, and Desktop operate 100% directly on-device. |
 
 ---
 
-## System Architecture Diagram (Current `v2.0.40` Verified State)
+## System Architecture Diagram (`v2.0.42` Zero-Server State)
 
 ```mermaid
 flowchart TB
     subgraph Native["Android APK & Windows/Linux Desktop (100% Direct On-Device Browsing)"]
         direction TB
-        Shell["Desktop WebContentsView / Android Pooled WebView"]
-        Shields["18 Active Native Privacy Shields\n(shouldInterceptRequest / webRequest, Cosmetic CSS, DoH/CNAME, WebRTC, Chameleon)"]
+        Shell["Desktop WebContentsView + Preload / Android Pooled WebView + addDocumentStartJavaScript"]
+        Shields["28 Active Native Privacy Shields\n(8 Filter Lists + uBO Parser, DoH/CNAME, Bounce Cookie Eviction, Anti-Adblock Defuser, Lossless EXIF Stripper, Chameleon)"]
         Vault["Local Storage: AES-GCM-256 Vault / Android Keystore / Biometrics + Offline Files"]
         Shell --> Shields --> Vault
     end
 
-    subgraph WebHub["Web PWA Preview (omarvio-browser.pages.dev)"]
+    subgraph WebHub["Web PWA Static Hub (omarvio-browser.pages.dev — 100% Zero-Server)"]
         direction TB
-        WebUI["React Shell, Offline Tools, Link Clinic, IndexedDB Store & Live UI Preview"]
-        Edge["Current v2.0.40 Stateless Edge Helpers (/api/search, /api/rates, /api/proxy, /api/ai/chat, /api/admin KV totals)\nScheduled for Full Zero-Server Removal in v2.0.41 (See ROADMAP.md)"]
-        WebUI --> Edge
+        WebUI["Static Client UI, Link Clinic, Lossless EXIF Stripper, Live 1-Click Self-Test, IndexedDB Store & Official Downloads"]
+        Direct["Direct Browser / GitHub Releases / Client-Side Search & Direct AI (Zero OMARVIO Server, Zero Proxy, Zero KV)"]
+        WebUI --> Direct
     end
 ```
 
-* **Zero User Browsing Database:** OMARVIO never stores user accounts, browsing history, search logs, IP logs, or behavioral ad profiles.
-* **Honest `v2.0.40` Edge Disclosure:** While **Android** and **Desktop** connect directly to websites with zero proxy, the **Web PWA** in `v2.0.40` still includes Cloudflare Pages edge helpers (`/api/search`, `/api/rates`, `/api/ai/chat`, optional `/api/proxy`, and `/api/admin` storing anonymous daily aggregate visit/download counters + voluntary feedback in `OMARVIO_KV`). Removal of all edge/KV endpoints is locked for **`v2.0.41`** in [`ROADMAP.md`](./ROADMAP.md).
-
 ---
 
-## Verified 18 Privacy & Security Shields Audit (`v2.0.40` Honest Platform Matrix)
+## Verified 28 Privacy & Security Shields Audit (`v2.0.42` Platform Matrix)
 
-Every shield below has been verified directly against the current codebase—showing **exactly** where it runs natively today and where browser-tab sandbox limits apply:
-
-| # | Shield Name | Android APK | Windows / Linux Desktop | Web PWA (Browser Sandbox) |
+| # | Shield Layer | Android APK | Windows / Linux Desktop | Web PWA (Browser Sandbox) |
 | :---: | :--- | :--- | :--- | :--- |
-| **1** | **EasyList Ad Blocker** | Active (`shouldInterceptRequest` + cosmetic CSS) | Active (`session.webRequest` + cosmetic CSS) | Link Clinic / cached rules + optional Edge Proxy |
-| **2** | **EasyPrivacy Tracker Shield** | Active (native request blocking) | Active (`webRequest` host/pattern blocking) | Same-origin filter + optional Edge Proxy |
-| **3** | **Privacy Badger Heuristics** | Active (3P tracker host & param check) | Active (3P tracker blocking) | Link & domain audit + optional Edge Proxy |
-| **4** | **Peter Lowe Host Guard** | Active (0ms host lookup + community sync) | Active (host set + community sync) | Cached host checks in client engine |
-| **5** | **Malware & Crypto-Miner Defense** | Active (miner/malware host blocking) | Active (`onBeforeRequest` blocking) | Link Clinic pre-visit URL blocking |
-| **6** | **Semantic Anti-Phishing Shield** | Active (`auditUrlSecurity` + brand check) | Active (`auditUrlSecurity` + brand check) | Active (`auditUrlSecurity` + brand mismatch check) |
-| **7** | **Smart Cookie Auto-Rejector** | Active (3P cookie policy + CSS/JS dismiss) | Active (`webRequest` 3P cookie + CSS/JS) | Cookie/storage isolation in same-origin tools |
-| **8** | **Encrypted Private DNS (DoH)** | Active (CNAME resolution via selected DoH) | Active (`app.configureHostResolver` / DoH) | Query param preference forwarded on Edge mode |
-| **9** | **CNAME Cloaking Defense** | Active (async DoH CNAME cache inspection) | Active (Node `dns.resolveCname` inspection) | Edge/Link inspection only (browser lacks DNS API) |
-| **10** | **WebRTC IP Leak Shield** | Active (WebView `RTCPeerConnection` wrapper) | Active (`disable_non_proxied_udp` flag + relay wrapper) | Limited inside third-party cross-origin iframes |
-| **11** | **SSO-Safe Referrer & Link Cleaner** | Active (`fbclid`/`gclid`/`utm_*` strip + `document.referrer` trim) | Active (URL cleaner + header/JS referrer trim) | Active for all Omnibox/Share/Link Clinic URLs |
-| **12** | **DNT & Global Privacy Control** | Active (`DNT: 1` & `navigator.globalPrivacyControl`) | Active (`DNT: 1`, `Sec-GPC: 1` & JS flags) | Sent in optional Edge Proxy requests |
-| **13** | **Chameleon Anti-Fingerprinting** | Active (Canvas/Audio wrapper; bypasses select auth/stream sites for compatibility) | Active (Canvas/Audio wrapper; auth-safe bypass) | Client preview & internal frames only |
-| **14** | **Local Network Port-Scan Shield** | Active (blocks `localhost`/`192.168.x.x` subresources + `fetch`/XHR) | Active (`onBeforeRequest` + `fetch`/XHR guard) | Blocks local IP URLs in Omnibox / Link Clinic |
-| **15** | **Sensor & Battery API Spoofing** | Active (`getBattery` + motion/orientation wrappers) | Active (`getBattery` + motion/orientation wrappers) | Internal/proxied frames only (sandboxed on external tabs) |
-| **16** | **Ultrasonic Blocker (`>=17.5 kHz`)** | Active (`OscillatorNode` / `AudioNode` low-pass clamp) | Active (`OscillatorNode` / `AudioNode` low-pass clamp) | Internal/proxied frames only |
-| **17** | **EXIF & Metadata Upload Stripper** | Active (on-device tool stripper + WebView upload hooks) | Active (on-device tool stripper + upload hooks) | Active in built-in Upload/Image tools (`exifStripper.ts`) |
-| **18** | **Active Deception & Jitter** | Active (benign `200` tracker responses + `DOMRect` micro-jitter) | Active (honey-token stubs + `DOMRect` micro-jitter) | Active in Edge Proxy / internal tools |
-
-> *Honest Technical Note (`v2.0.40` → `v2.0.41`):* Today's native runtime injects JS-world protections at page navigation (`onPageStarted`/`did-finish-load`) using host-set + pattern rules. In **`v2.0.41`**, we upgrade to early `document-start` subframe injection, full uBO/EasyList network + cosmetic scriptlets, universal `FormData` upload EXIF stripping, and a built-in Live Privacy Self-Test (see [`ROADMAP.md`](./ROADMAP.md)).
+| **1–2** | **EasyList + uBO & EasyPrivacy** | Active (`shouldInterceptRequest` + uBO rules + CSS) | Active (`webRequest` + uBO rules + CSS) | Link Clinic + cached 8-list uBO rule tester |
+| **3–4** | **AdGuard, Regional (BD/SA/EU/AR), Peter Lowe & Privacy Badger** | Active (8 lists synced from static/raw JSON) | Active (`webRequest` 8-list matching) | Client-side domain/path audit & tester |
+| **5–7** | **Cosmetic Zapper, Annoyances Suppressor & Anti-Adblock (`##+js`)** | Active (`document-start` + `fuckAdBlock` defuser) | Active (`preload` + `##+js` defuser) | Built-in preview tools + generator inspectable |
+| **8–9** | **Malware/Crypto-Miner & Homograph (`xn--`) Anti-Phishing** | Active (PayPal/Google/Microsoft/BD banks safe) | Active (PayPal/Google/Microsoft/BD banks safe) | Active (`auditUrlSecurity` + Link Clinic) |
+| **10–12** | **CNAME Cloaking, Encrypted DoH DNS & HTTPS-Only** | Active (direct DoH CNAME inspection + HTTPS) | Active (`configureHostResolver` + `dns.resolveCname`) | Link Clinic HTTPS upgrade + DNS hints |
+| **13** | **Document-Start Subframe Injection** | Active (`WebViewCompat.addDocumentStartJavaScript`) | Active (all-frames isolated `preload`) | Active inside internal sandboxed frames |
+| **14–16** | **Canvas/`OffscreenCanvas`, WebGL & AudioContext/`AnalyserNode`** | Active (per-site farbling; OAuth/Maps safe) | Active (per-site farbling; OAuth/Maps safe) | Verified in Live 1-Click Privacy Self-Test |
+| **17–18** | **Ultrasonic Blocker (`>=17.5 kHz`) & Font/`DOMRect` Jitter** | Active (`OscillatorNode`/Audio clamp + rect jitter) | Active (`OscillatorNode`/Audio clamp + rect jitter) | Active in internal frames & self-test probe |
+| **19–22** | **Behavior/`sendBeacon` Limiter, Sensor/HW Norm & WebRTC Kill** | Active (`hardwareConcurrency`/screen norm + ICE filter) | Active (`disable_non_proxied_udp` + HW norm) | Runtime norm preview & self-test check |
+| **23** | **Lossless Binary EXIF/GPS/PNG Upload Stripper** | Active (JPEG/PNG byte stripper on `<input>`, `FileReader`) | Active (`exifStripper` on `<input>`, `FileReader`, `FormData`) | Active lossless stripper in Upload & Image tools |
+| **24–25** | **URL/Clipboard Token Cleaner & LAN Port-Scan Shield** | Active (`fbclid`/`gclid`/`utm_*` + `127.0.0.1` block) | Active (`onBeforeRequest` + URL cleaner) | Active on all Omnibox, Share & Link Clinic URLs |
+| **26–27** | **3P Cookie & Bounce-Tracking Eviction + Referrer/`DNT`/`Sec-GPC`** | Active (`evictBounceTrackerCookiesIfNeeded` + headers) | Active (`webRequest` eviction + headers) | Link/tracker audit & same-origin tools |
+| **28** | **Hardware Keystore/AES-256 Vault + 1-Click Live Self-Test** | Active (Android Keystore + In-App Self-Test UI) | Active (AES-GCM-256 + Settings Self-Test) | Active (AES-GCM-256 + 1-Click Live Self-Test) |
 
 ---
 
-## Verified App Features Directory (`v2.0.40`)
-
-| Feature Area | Plain-Language Description (Verified Working) | Platforms |
-| :--- | :--- | :--- |
-| **OMARVIO Smart Search** | Multi-source search + live FX currency & math helpers | Web · Desktop · Android |
-| **Browser & Tab Engine** | Multi-tab switcher, **Incognito Tabs**, Desktop Viewport, **Split-View**, **PiP**, Tab Sleeper, and **1-Tap Panic Wipe** | Web · Desktop · Android |
-| **Per-Site Controls & Link Clinic** | Per-domain toggles for JS, Popups, Trackers, 3P Cookies & Fingerprint Resist, plus **Link Clinic** URL audit | Web · Desktop · Android |
-| **Native Find in Page** | Page text search with `active / total` match counter (`findInPage` on Desktop, `findAllAsync` on Android, DOM highlight on Web) | Web · Desktop · Android |
-| **Slow-Net Lite Data Saver** | Skips heavy third-party images/videos (`onBeforeRequest`, `shouldInterceptRequest`, Edge Lite mode) | Web · Desktop · Android |
-| **GPU Control & Night Shield** | Hardware acceleration toggle, **OLED Dark Mode**, and warm **Night Shield** filter | Web · Desktop · Android |
-| **Reader Mode & Voice Listen** | Clutter-free reading + **Read Aloud** speech playback and **Auto-Scroll** | Web · Desktop · Android |
-| **Live Page Translator** | Full-page translation across **20+ global languages** | Web · Desktop · Android |
-| **World AI Hub & Local AI** | On-Device Chrome Built-in AI (`window.ai`), Local **Ollama (`127.0.0.1`)**, Edge/fallback AI, plus 12 AI links | Web · Desktop · Android |
-| **Persistent Offline Downloads** | Media stream prober + Web **IndexedDB (`omarvio_downloads_db`)**, Desktop Download Hub, Android `.mht` saver | Web · Desktop · Android |
-| **Document Viewer & PDF Signer** | Built-in `idb://` & local file reader/editor with persistent notes and PDF signature embedding | Web · Desktop · Android |
-| **Camera Lens (OCR & Visual)** | Offline OCR (`eng` + `ben`), QR/barcode scanner, and local dominant color/brightness frame analyzer | Web · Desktop · Android |
-| **PowerTools & Floating Media** | Floating playback, 250% GainNode boost, `Pure Audio`, Ghost Relay Profile autofill, Scratchpad, Page Diff | Web · Desktop · Android |
-| **Live Diagnostics & Telemetry** | Live blocked-tracker badge, genuine RAM/CPU/battery diagnostics, and transparent aggregate totals | Web · Desktop · Android |
-| **20 Global Languages (RTL Ready)** | Instant UI switching across English, Bengali, Hindi, Arabic (RTL), Spanish, French, German, Japanese, Korean, Chinese, Urdu, Persian, and more | Web · Desktop · Android |
-
----
-
-## Direct Open-Source Code Audit Map (`Apache-2.0`)
+## Direct Open-Source Code Audit Map (`Apache-2.0` · Zero Stubs)
 
 | Audited Component | Direct Source Path |
 | :--- | :--- |
-| **Master 4-Part Roadmap (`v2.0.41+`)** | [`ROADMAP.md`](./ROADMAP.md) |
+| **Master 4-Part Roadmap (`v2.0.42` → `v2.0.43+`)** | [`ROADMAP.md`](./ROADMAP.md) |
 | **A-to-Z Features & Architecture** | [`README.md`](./README.md) · [`GUIDE.md`](./GUIDE.md) · [`CHANGELOG.md`](./CHANGELOG.md) |
-| **18 Privacy Shields & Filter Lists** | [`src/engine/adblocker.ts`](./src/engine/adblocker.ts) · [`src/engine/trackerRadar.ts`](./src/engine/trackerRadar.ts) · [`src/engine/security.ts`](./src/engine/security.ts) |
-| **Per-Site Controls & Translation** | [`src/engine/siteControls.ts`](./src/engine/siteControls.ts) · [`src/engine/translator.ts`](./src/engine/translator.ts) · [`src/engine/metrics.ts`](./src/engine/metrics.ts) |
+| **28 Privacy Shields, Filter Lists & Self-Test** | [`src/engine/adblocker.ts`](./src/engine/adblocker.ts) · [`src/engine/contentScripts.ts`](./src/engine/contentScripts.ts) · [`src/engine/privacySelfTest.ts`](./src/engine/privacySelfTest.ts) |
+| **Lossless Binary EXIF/PNG Stripper** | [`src/engine/exifStripper.ts`](./src/engine/exifStripper.ts) |
+| **Genuine Multi-Source Search Core** | [`src/engine/search/smartSearchCore.ts`](./src/engine/search/smartSearchCore.ts) |
+| **Per-Site Controls, Security & Translation** | [`src/engine/siteControls.ts`](./src/engine/siteControls.ts) · [`src/engine/security.ts`](./src/engine/security.ts) · [`src/engine/translator.ts`](./src/engine/translator.ts) |
 | **Encrypted Vault & Offline Store** | [`src/engine/vault.ts`](./src/engine/vault.ts) · [`src/engine/offlineBlobDb.ts`](./src/engine/offlineBlobDb.ts) |
 | **Android Native Kotlin Shell** | [`android/app/src/main/java/com/omarvio/browser`](./android/app/src/main/java/com/omarvio/browser) |
 | **Windows & Linux Desktop Shell** | [`desktop/main.cjs`](./desktop/main.cjs) · [`desktop/preload.cjs`](./desktop/preload.cjs) · [`desktop/shell.html`](./desktop/shell.html) |
-| **Privacy, Terms & Release Checksums** | [`PRIVACY.md`](./PRIVACY.md) · [`TERMS.md`](./TERMS.md) · [`SECURITY.md`](./SECURITY.md) · [`SECURITY_ATTESTATION.md`](./SECURITY_ATTESTATION.md) |
+| **Permissive Licenses & Attribution** | [`LICENSE`](./LICENSE) · [`NOTICE`](./NOTICE) |
+| **Privacy, Terms & Security Verification** | [`PRIVACY.md`](./PRIVACY.md) · [`TERMS.md`](./TERMS.md) · [`SECURITY.md`](./SECURITY.md) |
 
 ---
 
@@ -170,8 +139,9 @@ Every shield below has been verified directly against the current codebase—sho
 
 ## Cryptographic Integrity & Certificate Verification
 
-- **Single Binding Manifest:** [`omarvio.binding.json`](./omarvio.binding.json) (`version: 2.0.40`, `versionCode: 40`, `packageName: com.omarvio.browser`)
+- **Single Binding Manifest:** [`omarvio.binding.json`](./omarvio.binding.json) (`version: 2.0.42`, `versionCode: 42`, `packageName: com.omarvio.browser`)
 - **Company & Brand Single Source of Truth:** [`src/config/companyProfile.ts`](./src/config/companyProfile.ts)
+- **Permissive Dependency Attributions:** [`NOTICE`](./NOTICE) (100% Apache-2.0 / MIT / ISC / BSD-2-Clause; zero GPL/AGPL)
 - **Android APK Manifest & Checksum:** [`public/apk-release.json`](./public/apk-release.json)
 - **Desktop Manifest & Checksums:** [`public/desktop-release.json`](./public/desktop-release.json)
 - **Locked Android Signing Certificate (`SHA-256`):**  
@@ -181,8 +151,9 @@ Every shield below has been verified directly against the current codebase—sho
 
 ## Documentation, Policies & Official Helpline
 
-- **[Master 4-Part Roadmap (`v2.0.41+`)](./ROADMAP.md)**
-- **[Release Changelog (`v2.0.40`)](./CHANGELOG.md)**
+- **[Master 4-Part Roadmap (`v2.0.42` → `v2.0.43+`)](./ROADMAP.md)**
+- **[Release Changelog (`v2.0.42`)](./CHANGELOG.md)**
+- **[Third-Party Permissive Licenses (`NOTICE`)](./NOTICE)**
 - **[Simple User Guide](https://omarvio-browser.pages.dev/guide.html)** · [`GUIDE.md`](./GUIDE.md)
 - **[Data Protection & Privacy Policy](https://omarvio-browser.pages.dev/privacy.html)** · [`PRIVACY.md`](./PRIVACY.md)
 - **[Terms & Conditions](https://omarvio-browser.pages.dev/terms.html)** · [`TERMS.md`](./TERMS.md)
