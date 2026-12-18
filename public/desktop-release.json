@@ -1,17 +1,17 @@
 {
   "repo": "omarvio-live/omarvio.browser.desktop",
   "releaseTag": "desktop-latest",
-  "version": "2.0.43",
-  "versionCode": 43,
+  "version": "2.0.44",
+  "versionCode": 44,
   "releaseUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/tag/desktop-latest",
-  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.43-win-x64.exe",
-  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.43-linux-x86_64.AppImage",
-  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.43-linux-amd64.deb",
-  "sha256": {
-    "OMARVIO-BROWSER-2.0.43-win-x64.exe": "0391944c093ae63864a6f63042d102dd0e441e4522a5d25c5d758da929ae5514",
-    "OMARVIO-BROWSER-2.0.43-linux-x86_64.AppImage": "23d8fc18506d48c7c912d8d80aadb1f4ad40ef362d6e3d9ab97cfdc1f92c10ee",
-    "OMARVIO-BROWSER-2.0.43-linux-amd64.deb": "84ae3e453a29713f7170532618498ea0894148196023b733ae20ff495bcf778e"
-  },
+  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.44-win-x64.exe",
+  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.44-linux-x86_64.AppImage",
+  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.44-linux-amd64.deb",
   "host": "github-releases",
-  "updatedAt": "2026-12-18T18:24:34.337Z"
+  "updatedAt": "2026-12-18T18:59:35.695Z",
+  "sha256": {
+    "OMARVIO-BROWSER-2.0.44-win-x64.exe": "904a6bb908326ee92b05515488a0ebdbdad2fd338fb070136888109b6929df36",
+    "OMARVIO-BROWSER-2.0.44-linux-x86_64.AppImage": "4854619a9a643a15843c741e5b21bd7f7029b448c1d479951f3e0ef58221b4a9",
+    "OMARVIO-BROWSER-2.0.44-linux-amd64.deb": "d169e82e6c283286839068c37de5faf4866a13ab9883383c7b8fa9a8b727b029"
+  }
 }
