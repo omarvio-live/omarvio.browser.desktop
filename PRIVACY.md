@@ -6,6 +6,9 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 
 ---
 
+> **Zero-Server Hosting Note:** The Web/PWA version lives statically on **Cloudflare Pages only**. We have **zero central server, zero database, and zero admin panel** — no user data ever goes to Cloudflare or to us. For **100% engine-level privacy shields**, use the native **Android APK** or **Windows/Linux** app.
+
+
 ## 0. Platform Privacy Scope & Sandbox Limitations (`v2.0.42`)
 
 ```
