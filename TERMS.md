@@ -1,11 +1,14 @@
 # Global Terms & Conditions — OMARVIO BROWSER
 
 **Unified Release Lock:** `v2.0.43` (`versionCode: 43`)  
-**OMARVIO GLOBAL LTD.** · Developer: `0MR OMAR` · `OID: 01` · `ODR: 025-80` · `OMA: 01`  
+**OMARVIO GLOBAL LTD.** · Developer: `MR OMAR` · `OID: 01` · `ODR: 025-80` · `OMA: 01`  
 **Applies Worldwide · Android APK/AAB, Windows PC, Linux Desktop, and Zero-Server Web Hub**  
 Online Version: [https://omarvio-browser.pages.dev/terms.html](https://omarvio-browser.pages.dev/terms.html) · Notices: [NOTICE](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source/blob/main/NOTICE)
 
 ---
+
+> **Zero-Server Hosting Note:** The Web/PWA version lives statically on **Cloudflare Pages only**. We have **zero central server, zero database, and zero admin panel** — no user data ever goes to Cloudflare or to us. For **100% engine-level privacy shields**, use the native **Android APK** or **Windows/Linux** app.
+
 
 ## 1. Worldwide Free Access & Zero-Stub Open-Audit License (`Apache-2.0`)
 - **OMARVIO BROWSER** is provided completely free of charge to individuals, students, researchers, and professionals worldwide across Android APK, Windows PC, Linux Desktop, and our Web Preview Hub—with zero account sign-up or paywalls.
