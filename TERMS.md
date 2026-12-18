@@ -1,6 +1,6 @@
 # Global Terms & Conditions — OMARVIO BROWSER
 
-**Unified Release Lock:** `v2.0.44` (`versionCode: 44`)  
+**Unified Release Lock:** `v2.0.45` (`versionCode: 45`)  
 **OMARVIO GLOBAL LTD.** · Developer: `MR OMAR` · `OID: 01` · `ODR: 025-80` · `OMA: 01`  
 **Applies Worldwide · Android APK/AAB, Windows PC, Linux Desktop, and Zero-Server Web Hub**  
 Online Version: [https://omarvio-browser.pages.dev/terms.html](https://omarvio-browser.pages.dev/terms.html) · Notices: [NOTICE](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source/blob/main/NOTICE)
@@ -60,4 +60,4 @@ To protect global users from tampered malware clones, surveillance forks, and in
 - **ব্র্যান্ড ও লোগো সুরক্ষা:** ওপেন-অডিট কোড থেকে কেউ নিজের জন্য পরিবর্তন করলে অবশ্যই আমাদের কোম্পানি নাম (`OMARVIO GLOBAL LTD.`), লোগো, ব্যানার এবং `com.omarvio.browser` প্যাকেজ আইডি সম্পূর্ণ বদলে নিজস্ব পরিচয়ে প্রকাশ করতে হবে।
 - অফিসিয়াল ও নিরাপদ অ্যাপ শুধুমাত্র `omarvio-browser.pages.dev`, `omarvio-app.pages.dev`, `com-omarvio-hybridstore.pages.dev`, `omarvio.cc.cc` এবং অফিসিয়াল GitHub রিলিজ চ্যানেল থেকে ডাউনলোড করুন এবং `SHA-256` ফিঙ্গারপ্রিন্ট মিলিয়ে নিন।
 
-**Official Contact:** `omarvio.official@gmail.com` · Telegram: [https://t.me/omarvio_app](https://t.me/omarvio_app) · ORCID: [https://orcid.org/0009-0000-4326-3343](https://orcid.org/0009-0000-4326-3343)
+**Official Contact:** `omarvio@cc.cc` · Telegram: [https://t.me/omarvio_app](https://t.me/omarvio_app) · ORCID: [https://orcid.org/0009-0000-4326-3343](https://orcid.org/0009-0000-4326-3343)
