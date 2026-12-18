@@ -1,6 +1,6 @@
 # Global User Data Protection & Privacy Policy — OMARVIO BROWSER
 
-**Unified Architecture Lock: `v2.0.43` (`versionCode: 43`)**  
+**Unified Architecture Lock: `v2.0.44` (`versionCode: 44`)**  
 **Effective Worldwide · Applies to Android APK, Windows PC, Linux Desktop, Web Preview Hub, and Open-Audit Mirror**  
 Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio-browser.pages.dev/privacy.html)
 
