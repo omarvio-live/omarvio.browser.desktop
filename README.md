@@ -1,18 +1,18 @@
-# OMARVIO BROWSER — Official Desktop Releases (Windows & Linux · `v2.0.45`)
+# OMARVIO BROWSER — Official Desktop Releases (Windows & Linux · `v2.0.46`)
 
 > **Binary-Only Release Repository:** This repository publishes verified Windows (`.exe`) and Linux (`.AppImage` / `.deb`) installers and checksums only (zero source code).  
 > **Full Open-Source Code, Documentation & Complete Terms:** **[https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source)**
 
 ---
 
-## Official Desktop Downloads (`v2.0.45`)
+## Official Desktop Downloads (`v2.0.46`)
 
 | Platform | Package Format | Official Download |
 | :--- | :--- | :--- |
-| **Windows x64** | NSIS Installer (`.exe`) | [Download Windows Setup](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.45-win-x64.exe) |
+| **Windows x64** | NSIS Installer (`.exe`) | [Download Windows Setup](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.46-win-x64.exe) |
 | **Windows x64 Portable** | Standalone Portable (`.exe`) | [Download Windows Portable](https://github.com/omarvio-live/omarvio.browser.desktop/releases/latest) |
-| **Linux Universal (`x86_64`)** | Portable `.AppImage` | [Download Linux AppImage](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.45-linux-x86_64.AppImage) |
-| **Linux Debian / Ubuntu** | `amd64` `.deb` Package | [Download Linux `.deb`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.45-linux-amd64.deb) |
+| **Linux Universal (`x86_64`)** | Portable `.AppImage` | [Download Linux AppImage](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.46-linux-x86_64.AppImage) |
+| **Linux Debian / Ubuntu** | `amd64` `.deb` Package | [Download Linux `.deb`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.46-linux-amd64.deb) |
 | **Release Manifest & Checksums** | Verified `SHA-256` hashes & `SHA256SUMS.txt` | [`public/desktop-release.json`](./public/desktop-release.json) · [Latest Release](https://github.com/omarvio-live/omarvio.browser.desktop/releases/latest) |
 
 ---
