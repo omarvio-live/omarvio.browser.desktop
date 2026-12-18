@@ -1,6 +1,6 @@
 # Global Terms & Conditions — OMARVIO BROWSER
 
-**Unified Release Lock:** `v2.0.43` (`versionCode: 43`)  
+**Unified Release Lock:** `v2.0.44` (`versionCode: 44`)  
 **OMARVIO GLOBAL LTD.** · Developer: `MR OMAR` · `OID: 01` · `ODR: 025-80` · `OMA: 01`  
 **Applies Worldwide · Android APK/AAB, Windows PC, Linux Desktop, and Zero-Server Web Hub**  
 Online Version: [https://omarvio-browser.pages.dev/terms.html](https://omarvio-browser.pages.dev/terms.html) · Notices: [NOTICE](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source/blob/main/NOTICE)
