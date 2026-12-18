@@ -1,6 +1,6 @@
 # Global User Data Protection & Privacy Policy — OMARVIO BROWSER
 
-**Unified Architecture Lock: `v2.0.44` (`versionCode: 44`)**  
+**Unified Architecture Lock: `v2.0.45` (`versionCode: 45`)**  
 **Effective Worldwide · Applies to Android APK, Windows PC, Linux Desktop, Web Preview Hub, and Open-Audit Mirror**  
 Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio-browser.pages.dev/privacy.html)
 
@@ -97,7 +97,7 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 ## 4. Per-Site Controls, Selective HTTPS Permissions & Zero-Server Operations
 - **Per-Site Isolation (`Allow JavaScript`, `Block Popups`, `Block Trackers`, `3rd-Party Cookies`, `Fingerprint Resist`):** Settings apply strictly per host on your device.
 - **Explicit Per-Origin Consent Only:** Location, Camera, and Microphone remain blocked on insecure pages and prompt per origin only over **HTTPS**.
-- **100% Static Web & Zero Backend Telemetry (`v2.0.42`):** Community filter lists (`public/filter-lists.json`), release manifests (`public/apk-release.json` / `desktop-release.json` / GitHub Releases API), and FX conversions fetch directly client-side. Usage diagnostics stay strictly on-device (`localStorage` / Android `SharedPreferences`), and optional user feedback submits via GitHub Issues or `mailto:omarvio.official@gmail.com`.
+- **100% Static Web & Zero Backend Telemetry (`v2.0.42`):** Community filter lists (`public/filter-lists.json`), release manifests (`public/apk-release.json` / `desktop-release.json` / GitHub Releases API), and FX conversions fetch directly client-side. Usage diagnostics stay strictly on-device (`localStorage` / Android `SharedPreferences`), and optional user feedback submits via GitHub Issues or `mailto:omarvio@cc.cc`.
 
 ---
 
@@ -115,4 +115,4 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 - **২৮টি অন-ডিভাইস প্রাইভেসি শিল্ড (Android/Desktop):** ৮টি ফিল্টার তালিকা (AdGuard ও Regional সহ), `document-start` সাবফ্রেম ইনজেকশন, অ্যান্টি-অ্যাডব্লক ডিফিউজার (`##+js`), বাউন্স-ট্র্যাকিং কুকি অপসারণ এবং পিক্সেল ক্ষতিহীন লসলেস বাইনারি EXIF/GPS রিমুভার নেটিভ অ্যাপে ডিভাইসেই কাজ করে।
 - **১-ক্লিক লাইভ সেলফ-টেস্ট:** সেটিংসের ভেতর থেকেই ১ ক্লিকে পরীক্ষা করে দেখতে পারবেন প্রাইভেসি শিল্ড ও লোকাল টুলস সঠিকভাবে কাজ করছে কি না।
 
-**Official Contact:** `omarvio.official@gmail.com` · Telegram: [https://t.me/omarvio_app](https://t.me/omarvio_app) · GitHub: [https://github.com/omarvio-official](https://github.com/omarvio-official)
+**Official Contact:** `omarvio@cc.cc` · Telegram: [https://t.me/omarvio_app](https://t.me/omarvio_app) · GitHub: [https://github.com/omarvio-official](https://github.com/omarvio-official)
