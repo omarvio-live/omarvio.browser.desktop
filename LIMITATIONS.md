@@ -1,4 +1,4 @@
-# Platform Privacy Scope & Limitations — OMARVIO BROWSER (`v2.0.46`)
+# Platform Privacy Scope & Limitations — OMARVIO BROWSER (`v2.0.47`)
 
 This release repository hosts **compiled binary installers and release manifests only**. Full open-source code, build scripts, and complete legal documentation are hosted separately in our official Open-Source Organization Repository:  
 -> **[https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source)**
