@@ -1,15 +1,15 @@
 # Global User Data Protection & Privacy Policy — OMARVIO BROWSER
 
-**Unified Architecture Lock: `v2.0.51` (`versionCode: 51`)**  
+**Unified Architecture Lock: `v2.0.52` (`versionCode: 52`)**  
 **Effective Worldwide · Applies to Android APK, Windows PC, Linux Desktop, Web Preview Hub, and Open-Audit Mirror**  
 Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio-browser.pages.dev/privacy.html)
 
 ---
 
-> **Zero-Server Hosting Note:** The Web/PWA version lives statically on **Cloudflare Pages only**. We have **zero central server, zero database, and zero admin panel** — no user data ever goes to Cloudflare or to us. For **100% engine-level privacy shields**, use the native **Android APK** or **Windows/Linux** app.
+> **Zero-Server Hosting Note:** The Web/PWA version runs strictly as static client assets. We operate **zero central user server, zero database, and zero admin panel** — no browsing history or personal data ever leaves your device. For **100% engine-level privacy shields**, use the native **Android APK** or **Windows/Linux** app.
 
 
-## 0. Platform Privacy Scope & Sandbox Limitations (`v2.0.50`)
+## 0. Platform Privacy Scope & Sandbox Limitations (`v2.0.52`)
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────┐
@@ -24,7 +24,7 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 │ 2. WEB PREVIEW & TOOLS HUB (omarvio-browser.pages.dev — 100% Zero-Server)  │
 │  ├─► Pure static PWA running inside your existing browser (Chrome/Safari)  │
 │  ├─► Local Tools: Link Clinic, Lossless EXIF Cleaner, AES Vault, Self-Test │
-│  ├─► ZERO Cloudflare functions, ZERO KV/D1 databases, ZERO proxy/admin API │
+│  ├─► ZERO serverless functions, ZERO KV/D1 databases, ZERO proxy/admin API │
 │  └─► SANDBOX LIMIT: Cannot enforce network/script/fingerprint/storage shields│
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -54,20 +54,20 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 
 ## 2. 100% On-Device Storage, Encrypted Vault & Zero-Residue Reset
 - **Strict Local Storage (Zero Cloud Backup):** All open tabs, browsing history, quick scratchpad notes, saved bookmarks, unified downloads (`Downloads/OMARVIO/` for audio, video, PDF/docs, images, `.mht`, and APKs), and per-origin site permissions reside exclusively inside your own device memory. On Android, cloud Auto-Backup is explicitly disabled (`android:allowBackup="false"` with all domains excluded in `backup_rules.xml` and `data_extraction_rules.xml`).
-- **Encrypted Vault:** Your **Privacy Vault** uses **FIPS 203 ML-KEM-768 + AES-GCM-256** (`@noble/post-quantum`) inside the **Web/Desktop JS Vault**, and hardware-backed **Android Keystore AES-256-GCM + Hybrid Envelope** (`PqcHybridShield.kt`) with Biometric/PIN protection on Android.
+- **Encrypted Vault:** Your **Privacy Vault** uses **FIPS 203 ML-KEM-768 + AES-GCM-256** (`@noble/post-quantum`) inside the **Web/Desktop JS Vault** (secret key wrapped by a non-extractable IndexedDB AES-GCM-256 key; Vault PIN protected with per-user random salted PBKDF2-100K; strict fail-closed decryption with zero plaintext fallback), and hardware-backed **Android Keystore AES-256-GCM + Hybrid Envelope** (`PqcHybridShield.kt`) with Biometric/PIN protection on Android.
 - **Zero-Residue Tracker Reset:** Every per-tab and global blocked-tracker counter resets cleanly to `0` the instant you close tabs, return Home, trigger **Clear Browsing Data**, tap **Panic Wipe**, or press **Reset** in Tracker Radar or Privacy Settings.
 - **Incognito Tabs:** Private tabs isolate session storage and leave zero persistent navigation history once closed.
 
 ---
 
-## 3. Verified 38-Layer Privacy & Security Shields (`v2.0.50` — Native Android, Windows & Linux Only)
+## 3. Verified 38-Layer Privacy & Security Shields (`v2.0.52` — Native Android, Windows & Linux Only)
 
 > **Important Scope Clarification:** Network-level ad/tracker blocking, fingerprinting protection, redirect/bounce tracking blocking, script-level blocking, third-party storage isolation, mixed-content enforcement, and live tracking detection below execute **only on Android, Windows, and Linux native versions**. The **Web/PWA version** (`omarvio-browser.pages.dev`) cannot enforce these protections inside your host browser sandbox and operates strictly as a zero-server preview, local URL/EXIF utility, rule-evaluator self-test, and download hub.
 
 1. **Full EasyList + uBO Network Engine** — Parses `$script`, `$third-party`, `$image`, `$subdocument`, `@@||`, and `##` rules locally on Android & Desktop (and as a URL/rule evaluator inside Web Link Clinic).
 2. **EasyPrivacy Tracker Shield** — Blocks analytics scripts and tracking beacons natively on Android & Desktop.
 3. **AdGuard & Regional Multi-Language Filters** — Adds AdGuard Social/Telemetry and Regional (Bangladesh/South-Asia/EU/Arab) filter lists across Web, Desktop, and Android.
-4. **Peter Lowe Host Guard & Privacy Badger Heuristics** — Fast 0ms local host-level blocking across all 8 active lists (`public/filter-lists.json`).
+4. **Peter Lowe Host Guard & Cross-Site Tracker/Param Shield** — Fast 0ms local host-level blocking across all 8 active lists (`public/filter-lists.json`) using static cross-site tracker lists, CNAME lookup, and tracking-parameter stripping.
 5. **Cosmetic CSS & Element Zapper (`##`)** — Removes blank ad slots and sponsored containers without altering page functionality.
 6. **Annoyances & Focus Mode Suppressor** — Declines cookie banners and hides Shorts/Reels/login overlays cleanly without breaking sign-in dialogs.
 7. **Anti-Adblock Scriptlet Neutralizer (`##+js`)** — Defuses `fuckAdBlock`, `blockAdBlock`, `sniffAdBlock`, `canRunAds`, `isAdBlockActive`, and `adBlockDetected`.
@@ -108,7 +108,8 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 ## 4. Per-Site Controls, Selective HTTPS Permissions & Zero-Server Operations
 - **Per-Site Isolation (`Allow JavaScript`, `Block Popups`, `Block Trackers`, `3rd-Party Cookies`, `Fingerprint Resist`, `Compatibility Mode`):** Settings apply strictly per host on your device.
 - **Explicit Per-Origin Consent Only:** Location, Camera, and Microphone remain blocked on insecure pages and prompt per origin only over **HTTPS**.
-- **100% Static Web & Zero Backend Telemetry (`v2.0.50`):** Community filter lists (`public/filter-lists.json`), release manifests (`public/apk-release.json` / `desktop-release.json` / GitHub Releases API), and FX conversions fetch directly client-side. Usage diagnostics stay strictly on-device (`localStorage` / Android `SharedPreferences`), and optional user feedback submits via GitHub Issues or `mailto:omarvio@cc.cc`.
+- **100% Static Web & Zero Backend Telemetry (`v2.0.52`):** Community filter lists (`public/filter-lists.json`), release manifests (`public/apk-release.json` / `desktop-release.json` / GitHub Releases API), and FX conversions fetch directly client-side. Usage diagnostics stay strictly on-device (`localStorage` / Android `SharedPreferences`), temporary HTTP override allowances (`Continue to HTTP Once`) stay strictly in memory for the current session only on Web and Android, and optional user feedback submits via GitHub Issues or `mailto:omarvio@cc.cc`.
+- **On-Demand Translation Disclosure (Desktop):** Only when you explicitly trigger **Translate Page** on Desktop, visible text snippets are sent directly to `translate.googleapis.com` to render your chosen language; no page text is transmitted otherwise.
 
 ---
 
@@ -119,7 +120,7 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 
 ---
 
-## বাংলা সংক্ষিপ্ত সারসংক্ষেপ (`v2.0.50` — ১০০% Zero-Server ও ৩৮-লেয়ার শিল্ড)
+## বাংলা সংক্ষিপ্ত সারসংক্ষেপ (`v2.0.52` — ১০০% Zero-Server ও ৩৮-লেয়ার শিল্ড)
 
 - **১০০% Zero-Server ওয়েব ও নেটিভ অ্যাপ:** কোনো কেন্দ্রীয় সার্ভার, প্রক্সি বা ডেটাবেস নেই। Android-এ Google ক্লাউড অটো-ব্যাকআপও বন্ধ (`allowBackup="false"`)। সব ডাউনলোড একটি একীভূত ফোল্ডারে (`Downloads/OMARVIO/`) সংরক্ষিত থাকে।
 - **Web/PWA স্যান্ডবক্স সীমাবদ্ধতার স্বচ্ছ ঘোষণা:** আপনার ফোনের বা পিসির প্রচলিত ব্রাউজারের ভেতর চলার কারণে Web/PWA ভার্সনে নেটওয়ার্ক-লেভেল অ্যাড/ট্র্যাকার ব্লকিং, ফিঙ্গারপ্রিন্টিং সুরক্ষা, রিডাইরেক্ট/বাউন্স ট্র্যাকিং ব্লকিং, স্ক্রিপ্ট ব্লকিং, থার্ড-পার্টি স্টোরেজ আইসোলেশন, মিক্সড-কনটেন্ট ব্লকিং এবং লাইভ ট্র্যাকিং ডিটেকশন কাজ করে না। এগুলো কেবল **Android, Windows এবং Linux** নেটিভ অ্যাপে কার্যকর।
