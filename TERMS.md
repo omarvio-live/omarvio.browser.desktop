@@ -1,6 +1,6 @@
 # Global Terms & Conditions — OMARVIO BROWSER
 
-**Unified Release Lock:** `v2.0.48` (`versionCode: 48`)  
+**Unified Release Lock:** `v2.0.49` (`versionCode: 49`)  
 **OMARVIO GLOBAL LTD.** · Developer: `MR OMAR` · `OID: 01` · `ODR: 025-80` · `OMA: 01`  
 **Applies Worldwide · Android APK/AAB, Windows PC, Linux Desktop, and Zero-Server Web Hub**  
 Online Version: [https://omarvio-browser.pages.dev/terms.html](https://omarvio-browser.pages.dev/terms.html) · Notices: [NOTICE](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source/blob/main/NOTICE)
@@ -12,7 +12,7 @@ Online Version: [https://omarvio-browser.pages.dev/terms.html](https://omarvio-b
 
 ## 1. Worldwide Free Access & Zero-Stub Open-Audit License (`Apache-2.0`)
 - **OMARVIO BROWSER** is provided completely free of charge to individuals, students, researchers, and professionals worldwide across Android APK, Windows PC, Linux Desktop, and our Web Preview Hub—with zero account sign-up or paywalls.
-- Publicly released client UI, genuine search core (`smartSearchCore.ts`), 28 privacy shield layers, lossless binary EXIF stripper (`exifStripper.ts`), live 1-click self-test (`privacySelfTest.ts`), Electron Desktop shell, Android Kotlin shell, permissive dependency attributions ([NOTICE](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source/blob/main/NOTICE)), and public documentation published at [`OMARVIO-Global-Ltd/omarvio-browser-open-source`](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source) are licensed under **Apache License 2.0** for full transparency, unblocked auditor compilation, and independent security verification.
+- Publicly released client UI, genuine search core (`smartSearchCore.ts`), 38-Layer privacy shields (`Core L1–L28` + `Advanced L29–L38`), lossless binary EXIF stripper (`exifStripper.ts`), live 13-probe self-test (`privacySelfTest.ts`), Electron Desktop shell, Android Kotlin shell, and permissive dependency attributions ([NOTICE](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source/blob/main/NOTICE)) published at [`OMARVIO-Global-Ltd/omarvio-browser-open-source`](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source) are licensed under **Apache License 2.0** for full transparency, unblocked auditor compilation, and independent security verification.
 - The trademarks **OMARVIO**, **OMARVIO BROWSER**, **OMARVIO App Store**, official artwork/banners/logos, and package identifiers (`com.omarvio.browser`, `com.omarvio.browser.desktop`) remain the exclusive intellectual property of **OMARVIO GLOBAL LTD.**
 
 ## 2. 100% On-Device Data Ownership & Zero-Server Ecosystem
@@ -55,7 +55,7 @@ To protect global users from tampered malware clones, surveillance forks, and in
 ## বাংলা সংক্ষিপ্ত শর্তাবলি ও নীতিমালা (A-to-Z Terms & Anti-Reverse-Engineering Summary)
 
 - **বিশ্বব্যাপী ফ্রি ব্যবহার:** **ওমারভিও ব্রাউজার (OMARVIO BROWSER)** Web PWA, Android APK ও Windows/Linux ডেস্কটপে সম্পূর্ণ বিনামূল্যে বৈধ ব্যক্তিগত, শিক্ষামূলক ও পেশাদার কাজে ব্যবহারের জন্য উন্মুক্ত—কোনো বাধ্যতামূলক অ্যাকাউন্ট ছাড়াই।
-- **শূন্য সার্ভার ও ডেটার ১০০% মালিকানা:** `v2.0.42` থেকে সম্পূর্ণ Zero-Server আর্কিটেকচার কার্যকর—আপনার হিস্ট্রি, বুকমার্ক, ভল্ট পাসওয়ার্ড, ডাউনলোড ও ২৮টি শিল্ড নিয়ন্ত্রণ সবসময় আপনার ডিভাইসেই থাকে।
+- **শূন্য সার্ভার ও ডেটার ১০০% মালিকানা:** `v2.0.48`-এ সম্পূর্ণ Zero-Server আর্কিটেকচার কার্যকর—আপনার হিস্ট্রি, বুকমার্ক, ভল্ট পাসওয়ার্ড, ডাউনলোড ও ৩৮-লেয়ার শিল্ড নিয়ন্ত্রণ সবসময় আপনার ডিভাইসেই থাকে (Android-এ `allowBackup="false"`)।
 - **রিভার্স ইঞ্জিনিয়ারিং ও বাইনারি টেম্পারিং সম্পূর্ণ নিষিদ্ধ:** অফিসিয়াল **Android APK/AAB (`com.omarvio.browser`)**, **Windows (`.exe`)** বা **Linux (`.AppImage` / `.deb`)** বাইনারি কোনোভাবেই ডি-কম্পাইল, রিভার্স ইঞ্জিনিয়ারিং, কোড পরিবর্তন (Patch), রিপ্যাকেজ বা পুনরায় সাইনিং করা সম্পূর্ণ বেআইনি ও কঠোরভাবে নিষিদ্ধ।
 - **ব্র্যান্ড ও লোগো সুরক্ষা:** ওপেন-অডিট কোড থেকে কেউ নিজের জন্য পরিবর্তন করলে অবশ্যই আমাদের কোম্পানি নাম (`OMARVIO GLOBAL LTD.`), লোগো, ব্যানার এবং `com.omarvio.browser` প্যাকেজ আইডি সম্পূর্ণ বদলে নিজস্ব পরিচয়ে প্রকাশ করতে হবে।
 - অফিসিয়াল ও নিরাপদ অ্যাপ শুধুমাত্র `omarvio-browser.pages.dev`, `omarvio-app.pages.dev`, `com-omarvio-hybridstore.pages.dev`, `omarvio.cc.cc` এবং অফিসিয়াল GitHub রিলিজ চ্যানেল থেকে ডাউনলোড করুন এবং `SHA-256` ফিঙ্গারপ্রিন্ট মিলিয়ে নিন।
