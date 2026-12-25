@@ -1,17 +1,17 @@
 {
   "repo": "omarvio-live/omarvio.browser.desktop",
   "releaseTag": "desktop-latest",
-  "version": "2.0.52",
-  "versionCode": 52,
+  "version": "2.0.53",
+  "versionCode": 53,
   "releaseUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/tag/desktop-latest",
-  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.52-win-x64.exe",
-  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.52-linux-x86_64.AppImage",
-  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.52-linux-amd64.deb",
+  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.53-win-x64.exe",
+  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.53-linux-x86_64.AppImage",
+  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.53-linux-amd64.deb",
   "host": "github-releases",
-  "updatedAt": "2026-12-25T15:20:22.577Z",
+  "updatedAt": "2026-12-25T16:09:52.188Z",
   "sha256": {
-    "OMARVIO-BROWSER-2.0.52-win-x64.exe": "7dd9711a5d8f81886389377f401115438a68ca4fe4d46c760806a52243c3dfee",
-    "OMARVIO-BROWSER-2.0.52-linux-x86_64.AppImage": "61754e5ea57eded66f95121962d8bd42770652d045db3bd392157861223894ca",
-    "OMARVIO-BROWSER-2.0.52-linux-amd64.deb": "6e458be272f898b4a5f1ef16b7c07de89445ede763762cdd641ffd60e8e60c72"
+    "OMARVIO-BROWSER-2.0.53-win-x64.exe": "fa1f641038a0af3a6fbf117e4585cf59a87905fbdeba54f3cb14578b23397c0d",
+    "OMARVIO-BROWSER-2.0.53-linux-x86_64.AppImage": "fb653f8366c90de2937f0bb4b24f3a0f1119ba9f51b219383696a3e4c6f891a1",
+    "OMARVIO-BROWSER-2.0.53-linux-amd64.deb": "f76e20ba4e73ac2a2e0b9366ddb80cba7053742e103ac9635cdd7a456653fe99"
   }
 }
