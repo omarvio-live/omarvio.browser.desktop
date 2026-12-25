@@ -1,17 +1,17 @@
 {
   "repo": "omarvio-live/omarvio.browser.desktop",
   "releaseTag": "desktop-latest",
-  "version": "2.0.53",
-  "versionCode": 53,
+  "version": "2.0.54",
+  "versionCode": 54,
   "releaseUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/tag/desktop-latest",
-  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.53-win-x64.exe",
-  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.53-linux-x86_64.AppImage",
-  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.53-linux-amd64.deb",
-  "sha256": {
-    "OMARVIO-BROWSER-2.0.53-win-x64.exe": "681dc2f64611bfbcc4049e5af0f0740bddc6717072547f9050436595cdbd5ef1",
-    "OMARVIO-BROWSER-2.0.53-linux-x86_64.AppImage": "d3e4b44f4adf2016e01273e6b060bb24caece48ccc790e1a2193051c2988e304",
-    "OMARVIO-BROWSER-2.0.53-linux-amd64.deb": "9c962437c20a85843e753410c2c12eb1cc73a78c6ca8021406a0495672edc2ac"
-  },
+  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.54-win-x64.exe",
+  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.54-linux-x86_64.AppImage",
+  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.54-linux-amd64.deb",
   "host": "github-releases",
-  "updatedAt": "2026-12-25T16:26:21.550Z"
+  "updatedAt": "2026-12-25T16:53:56.652Z",
+  "sha256": {
+    "OMARVIO-BROWSER-2.0.54-win-x64.exe": "3cc5e393d0ecd4200f5ec14b4d585500d0a57126cabac6ce0a3148832a6b1818",
+    "OMARVIO-BROWSER-2.0.54-linux-x86_64.AppImage": "d6f16f0f27bf6c865a9e1b036f713c452b638488c37e6822786958d1288a9beb",
+    "OMARVIO-BROWSER-2.0.54-linux-amd64.deb": "b372194217eed1b213fb44402f4d75b048fa3c17126fa27501ac22da60daa178"
+  }
 }
