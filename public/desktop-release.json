@@ -1,17 +1,17 @@
 {
   "repo": "omarvio-live/omarvio.browser.desktop",
   "releaseTag": "desktop-latest",
-  "version": "2.0.50",
-  "versionCode": 50,
+  "version": "2.0.51",
+  "versionCode": 51,
   "releaseUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/tag/desktop-latest",
-  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.50-win-x64.exe",
-  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.50-linux-x86_64.AppImage",
-  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.50-linux-amd64.deb",
-  "sha256": {
-    "OMARVIO-BROWSER-2.0.50-win-x64.exe": "bc85235dc27e7552f8b92df369d077e9385cac1b6cef4bf345db8839a4a5a517",
-    "OMARVIO-BROWSER-2.0.50-linux-x86_64.AppImage": "ae52a1d164a8f64e917489be240e0ce92f638dd1ae99e8e05c249b1a69ee0e97",
-    "OMARVIO-BROWSER-2.0.50-linux-amd64.deb": "bf86121e11734aaaf068154606dd0f5856091d3002b423c3ed1a2cb9660dde10"
-  },
+  "windowsUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.51-win-x64.exe",
+  "linuxAppImageUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.51-linux-x86_64.AppImage",
+  "linuxDebUrl": "https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.51-linux-amd64.deb",
   "host": "github-releases",
-  "updatedAt": "2026-12-25T04:31:40.809Z"
+  "updatedAt": "2026-12-25T05:00:57.091Z",
+  "sha256": {
+    "OMARVIO-BROWSER-2.0.51-win-x64.exe": "2d84d030696ff163eb72915b9d28490e87891f77e4a58cf9c09300abbbde18e4",
+    "OMARVIO-BROWSER-2.0.51-linux-x86_64.AppImage": "7bc6f1529e488e85fc77a90f9c95695b327347589fd64f615a5d148bfdb4f487",
+    "OMARVIO-BROWSER-2.0.51-linux-amd64.deb": "8e97ae046cc1967d95135c525e33509b2f24f8da724c9393c3e2bb63494e7e19"
+  }
 }
