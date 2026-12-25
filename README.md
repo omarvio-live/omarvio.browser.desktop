@@ -1,17 +1,17 @@
-# OMARVIO BROWSER — Official Desktop Releases (Windows & Linux · `v2.0.49`)
+# OMARVIO BROWSER — Official Desktop Releases (Windows & Linux · `v2.0.50`)
 
 > **Binary-Only Release Repository:** This repository publishes verified Windows (`.exe`) and Linux (`.AppImage` / `.deb`) installers and checksums only (zero source code).  
 > **Full Open-Source Code, Documentation & Complete Terms:** **[https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source](https://github.com/OMARVIO-Global-Ltd/omarvio-browser-open-source)**
 
 ---
 
-## Official Desktop Downloads (`v2.0.49`)
+## Official Desktop Downloads (`v2.0.50`)
 
 | Platform | Package Format | Official Download |
 | :--- | :--- | :--- |
-| **Windows x64** | NSIS Setup Installer (`.exe`) | [Download Windows Setup](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.49-win-x64.exe) |
-| **Linux Universal (`x86_64`)** | Portable `.AppImage` | [Download Linux AppImage](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.49-linux-x86_64.AppImage) |
-| **Linux Debian / Ubuntu** | `amd64` `.deb` Package | [Download Linux `.deb`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.49-linux-amd64.deb) |
+| **Windows x64** | NSIS Setup Installer (`.exe`) | [Download Windows Setup](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.50-win-x64.exe) |
+| **Linux Universal (`x86_64`)** | Portable `.AppImage` | [Download Linux AppImage](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.50-linux-x86_64.AppImage) |
+| **Linux Debian / Ubuntu** | `amd64` `.deb` Package | [Download Linux `.deb`](https://github.com/omarvio-live/omarvio.browser.desktop/releases/download/desktop-latest/OMARVIO-BROWSER-2.0.50-linux-amd64.deb) |
 | **Release Manifest & Checksums** | Verified `SHA-256` hashes & `SHA256SUMS.txt` | [`public/desktop-release.json`](./public/desktop-release.json) · [Latest Release](https://github.com/omarvio-live/omarvio.browser.desktop/releases/latest) |
 
 ---
