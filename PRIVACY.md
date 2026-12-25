@@ -1,6 +1,6 @@
 # Global User Data Protection & Privacy Policy — OMARVIO BROWSER
 
-**Unified Architecture Lock: `v2.0.49` (`versionCode: 49`)**  
+**Unified Architecture Lock: `v2.0.50` (`versionCode: 50`)**  
 **Effective Worldwide · Applies to Android APK, Windows PC, Linux Desktop, Web Preview Hub, and Open-Audit Mirror**  
 Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio-browser.pages.dev/privacy.html)
 
@@ -9,7 +9,7 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 > **Zero-Server Hosting Note:** The Web/PWA version lives statically on **Cloudflare Pages only**. We have **zero central server, zero database, and zero admin panel** — no user data ever goes to Cloudflare or to us. For **100% engine-level privacy shields**, use the native **Android APK** or **Windows/Linux** app.
 
 
-## 0. Platform Privacy Scope & Sandbox Limitations (`v2.0.48`)
+## 0. Platform Privacy Scope & Sandbox Limitations (`v2.0.49`)
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────┐
@@ -53,14 +53,14 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 ---
 
 ## 2. 100% On-Device Storage, Encrypted Vault & Zero-Residue Reset
-- **Strict Local Storage (Zero Cloud Backup):** All open tabs, browsing history, quick scratchpad notes, saved bookmarks, downloads, and per-origin site permissions reside exclusively inside your own device memory. On Android, cloud Auto-Backup is explicitly disabled (`android:allowBackup="false"` with all domains excluded in `backup_rules.xml` and `data_extraction_rules.xml`).
+- **Strict Local Storage (Zero Cloud Backup):** All open tabs, browsing history, quick scratchpad notes, saved bookmarks, unified downloads (`Downloads/OMARVIO/` for audio, video, PDF/docs, images, `.mht`, and APKs), and per-origin site permissions reside exclusively inside your own device memory. On Android, cloud Auto-Backup is explicitly disabled (`android:allowBackup="false"` with all domains excluded in `backup_rules.xml` and `data_extraction_rules.xml`).
 - **Encrypted Vault:** Your **Privacy Vault** uses **FIPS 203 ML-KEM-768 + AES-GCM-256** (`@noble/post-quantum`) inside the **Web/Desktop JS Vault**, and hardware-backed **Android Keystore AES-256-GCM + Hybrid Envelope** (`PqcHybridShield.kt`) with Biometric/PIN protection on Android.
 - **Zero-Residue Tracker Reset:** Every per-tab and global blocked-tracker counter resets cleanly to `0` the instant you close tabs, return Home, trigger **Clear Browsing Data**, tap **Panic Wipe**, or press **Reset** in Tracker Radar or Privacy Settings.
 - **Incognito Tabs:** Private tabs isolate session storage and leave zero persistent navigation history once closed.
 
 ---
 
-## 3. Verified 38-Layer Privacy & Security Shields (`v2.0.48` — Native Android, Windows & Linux Only)
+## 3. Verified 38-Layer Privacy & Security Shields (`v2.0.49` — Native Android, Windows & Linux Only)
 
 > **Important Scope Clarification:** Network-level ad/tracker blocking, fingerprinting protection, redirect/bounce tracking blocking, script-level blocking, third-party storage isolation, mixed-content enforcement, and live tracking detection below execute **only on Android, Windows, and Linux native versions**. The **Web/PWA version** (`omarvio-browser.pages.dev`) cannot enforce these protections inside your host browser sandbox and operates strictly as a zero-server preview, local URL/EXIF utility, rule-evaluator self-test, and download hub.
 
@@ -75,7 +75,7 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 9. **Semantic Brand & Homograph (`xn--`) Anti-Phishing Guard** — Detects lookalike phishing URLs while keeping legitimate PayPal, Google, Microsoft, GitHub, and Bangladesh banking sites untouched.
 10. **CNAME Cloaking Defense** — Resolves CNAME records directly via DoH on Android and Node `dns.resolveCname` on Desktop to expose disguised first-party trackers.
 11. **Native Encrypted Private DNS (DoH)** — Uses Cloudflare, Quad9, AdGuard, or Custom DoH natively on Android & Electron Desktop (`app.configureHostResolver`).
-12. **HTTPS-Only Upgrade & Mixed-Content Guard** — Upgrades plain HTTP links to encrypted HTTPS automatically and enforces `MIXED_CONTENT_NEVER_ALLOW` on Android (intentionally relaxed to `MIXED_CONTENT_COMPATIBILITY_MODE` only when the user turns HTTPS-Only OFF or enables 1-tap Per-Site Compatibility Mode for legacy/complex sites).
+12. **HTTPS-Only Upgrade & Mixed-Content Guard** — Upgrades plain HTTP links to encrypted HTTPS automatically. On Android, passive HTTP images/media use `MIXED_CONTENT_COMPATIBILITY_MODE` for universal site compatibility while **active** insecure HTTP subresources (`script`, `iframe`, `worker`, `object`, `embed`, `style`) stay blocked unless HTTPS-Only is OFF or Per-Site Compatibility Mode is enabled.
 13. **Document-Start Subframe Injection** — Registers protections before page scripts execute via `WebViewCompat.addDocumentStartJavaScript` (Android) and all-frames `preload` (Desktop).
 14. **Canvas & `OffscreenCanvas` Per-Site Farbling** — Perturbs canvas readouts cleanly on Android & Desktop while preserving Maps/YouTube rendering.
 15. **WebGL Vendor/Renderer & Shader Noise Spoofing** — Masks GPU fingerprint strings safely with OAuth/Maps compatibility.
@@ -108,7 +108,7 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 ## 4. Per-Site Controls, Selective HTTPS Permissions & Zero-Server Operations
 - **Per-Site Isolation (`Allow JavaScript`, `Block Popups`, `Block Trackers`, `3rd-Party Cookies`, `Fingerprint Resist`, `Compatibility Mode`):** Settings apply strictly per host on your device.
 - **Explicit Per-Origin Consent Only:** Location, Camera, and Microphone remain blocked on insecure pages and prompt per origin only over **HTTPS**.
-- **100% Static Web & Zero Backend Telemetry (`v2.0.48`):** Community filter lists (`public/filter-lists.json`), release manifests (`public/apk-release.json` / `desktop-release.json` / GitHub Releases API), and FX conversions fetch directly client-side. Usage diagnostics stay strictly on-device (`localStorage` / Android `SharedPreferences`), and optional user feedback submits via GitHub Issues or `mailto:omarvio@cc.cc`.
+- **100% Static Web & Zero Backend Telemetry (`v2.0.49`):** Community filter lists (`public/filter-lists.json`), release manifests (`public/apk-release.json` / `desktop-release.json` / GitHub Releases API), and FX conversions fetch directly client-side. Usage diagnostics stay strictly on-device (`localStorage` / Android `SharedPreferences`), and optional user feedback submits via GitHub Issues or `mailto:omarvio@cc.cc`.
 
 ---
 
@@ -119,11 +119,12 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 
 ---
 
-## বাংলা সংক্ষিপ্ত সারসংক্ষেপ (`v2.0.48` — ১০০% Zero-Server ও ৩৮-লেয়ার শিল্ড)
+## বাংলা সংক্ষিপ্ত সারসংক্ষেপ (`v2.0.49` — ১০০% Zero-Server ও ৩৮-লেয়ার শিল্ড)
 
-- **১০০% Zero-Server ওয়েব ও নেটিভ অ্যাপ:** কোনো কেন্দ্রীয় সার্ভার, প্রক্সি বা ডেটাবেস নেই। Android-এ Google ক্লাউড অটো-ব্যাকআপও বন্ধ (`allowBackup="false"`)।
+- **১০০% Zero-Server ওয়েব ও নেটিভ অ্যাপ:** কোনো কেন্দ্রীয় সার্ভার, প্রক্সি বা ডেটাবেস নেই। Android-এ Google ক্লাউড অটো-ব্যাকআপও বন্ধ (`allowBackup="false"`)। সব ডাউনলোড একটি একীভূত ফোল্ডারে (`Downloads/OMARVIO/`) সংরক্ষিত থাকে।
 - **Web/PWA স্যান্ডবক্স সীমাবদ্ধতার স্বচ্ছ ঘোষণা:** আপনার ফোনের বা পিসির প্রচলিত ব্রাউজারের ভেতর চলার কারণে Web/PWA ভার্সনে নেটওয়ার্ক-লেভেল অ্যাড/ট্র্যাকার ব্লকিং, ফিঙ্গারপ্রিন্টিং সুরক্ষা, রিডাইরেক্ট/বাউন্স ট্র্যাকিং ব্লকিং, স্ক্রিপ্ট ব্লকিং, থার্ড-পার্টি স্টোরেজ আইসোলেশন, মিক্সড-কনটেন্ট ব্লকিং এবং লাইভ ট্র্যাকিং ডিটেকশন কাজ করে না। এগুলো কেবল **Android, Windows এবং Linux** নেটিভ অ্যাপে কার্যকর।
 - **৩৮-লেয়ার অন-ডিভাইস প্রাইভেসি শিল্ড (Core L1–L28 + Advanced L29–L38):** ৮টি ফিল্টার তালিকা, YouTube অ্যাড-শিল্ড, `document-start` সাবফ্রেম ইনজেকশন, অ্যান্টি-অ্যাডব্লক ডিফিউজার, লসলেস EXIF রিমুভার, ডাবল-এক্সটেনশন ডাউনলোড গার্ড, ক্লিপবোর্ড গার্ড, অ্যান্টি-AI রিপ্লে/TDM এবং ভল্ট সুরক্ষা (Web/Desktop JS: ML-KEM-768 + AES-GCM-256; Android: Keystore AES-256-GCM)। ETag ইভিকশন (L31) Desktop-এ এবং TLS পরিবর্তন সতর্কতা (L35) Android-এ কার্যকর।
 - **১৩-প্রোব লাইভ সেলফ-টেস্ট:** সেটিংসের ভেতর থেকেই ১ ক্লিকে পরীক্ষা করে দেখতে পারবেন প্রাইভেসি শিল্ড ও লোকাল টুলস সঠিকভাবে কাজ করছে কি না।
 
+**Official Company Website:** [https://omarvio.pages.dev](https://omarvio.pages.dev) · **Browser Hub:** [https://omarvio-browser.pages.dev](https://omarvio-browser.pages.dev)  
 **Official Contact:** `omarvio@cc.cc` · Telegram: [https://t.me/omarvio_app](https://t.me/omarvio_app) · GitHub: [https://github.com/omarvio-official](https://github.com/omarvio-official)
