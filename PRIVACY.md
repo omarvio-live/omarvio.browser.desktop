@@ -1,6 +1,6 @@
 # Global User Data Protection & Privacy Policy — OMARVIO BROWSER
 
-**Unified Architecture Lock: `v2.0.53` (`versionCode: 53`)**  
+**Unified Architecture Lock: `v2.0.54` (`versionCode: 54`)**  
 **Effective Worldwide · Applies to Android APK, Windows PC, Linux Desktop, Web Preview Hub, and Open-Audit Mirror**  
 Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio-browser.pages.dev/privacy.html)
 
@@ -9,7 +9,7 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 > **Zero-Server Hosting Note:** The Web/PWA version runs strictly as static client assets. We operate **zero central user server, zero database, and zero admin panel** — no browsing history or personal data ever leaves your device. For **100% engine-level privacy shields**, use the native **Android APK** or **Windows/Linux** app.
 
 
-## 0. Platform Privacy Scope & Sandbox Limitations (`v2.0.53`)
+## 0. Platform Privacy Scope & Sandbox Limitations (`v2.0.54`)
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────┐
@@ -60,7 +60,7 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 
 ---
 
-## 3. Verified 38-Layer Privacy & Security Shields (`v2.0.53` — Native Android, Windows & Linux Only)
+## 3. Verified 38-Layer Privacy & Security Shields (`v2.0.54` — Native Android, Windows & Linux Only)
 
 > **Important Scope Clarification:** Network-level ad/tracker blocking, fingerprinting protection, redirect/bounce tracking blocking, script-level blocking, third-party storage isolation, mixed-content enforcement, and live tracking detection below execute **only on Android, Windows, and Linux native versions**. The **Web/PWA version** (`omarvio-browser.pages.dev`) cannot enforce these protections inside your host browser sandbox and operates strictly as a zero-server preview, local URL/EXIF utility, rule-evaluator self-test, and download hub.
 
@@ -108,7 +108,7 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 ## 4. Per-Site Controls, Selective HTTPS Permissions & Zero-Server Operations
 - **Per-Site Isolation (`Allow JavaScript`, `Block Popups`, `Block Trackers`, `3rd-Party Cookies`, `Fingerprint Resist`, `Compatibility Mode`):** Settings apply strictly per host on your device.
 - **Explicit Per-Origin Consent Only:** Location, Camera, and Microphone remain blocked on insecure pages and prompt per origin only over **HTTPS**.
-- **100% Static Web & Zero Backend Telemetry (`v2.0.53`):** Community filter lists (`public/filter-lists.json`), release manifests (`public/apk-release.json` / `desktop-release.json` / GitHub Releases API), and FX conversions fetch directly client-side. Usage diagnostics stay strictly on-device (`localStorage` / Android `SharedPreferences`), temporary HTTP override allowances (`Continue to HTTP Once`) stay strictly in memory for the current session only on Web and Android, and optional user feedback submits via GitHub Issues or `mailto:omarvio@cc.cc`.
+- **100% Static Web & Zero Backend Telemetry (`v2.0.54`):** Community filter lists (`public/filter-lists.json`), release manifests (`public/apk-release.json` / `desktop-release.json` / GitHub Releases API), and FX conversions fetch directly client-side. Usage diagnostics stay strictly on-device (`localStorage` / Android `SharedPreferences`), temporary HTTP override allowances (`Continue to HTTP Once`) stay strictly in memory for the current session only on Web and Android, and optional user feedback submits via GitHub Issues or `mailto:omarvio@cc.cc`.
 - **On-Demand Translation Disclosure (Desktop):** Only when you explicitly trigger **Translate Page** on Desktop, visible text snippets are sent directly to `translate.googleapis.com` to render your chosen language; no page text is transmitted otherwise.
 
 ---
@@ -120,7 +120,7 @@ Online Version: [https://omarvio-browser.pages.dev/privacy.html](https://omarvio
 
 ---
 
-## বাংলা সংক্ষিপ্ত সারসংক্ষেপ (`v2.0.53` — ১০০% Zero-Server ও ৩৮-লেয়ার শিল্ড)
+## বাংলা সংক্ষিপ্ত সারসংক্ষেপ (`v2.0.54` — ১০০% Zero-Server ও ৩৮-লেয়ার শিল্ড)
 
 - **১০০% Zero-Server ওয়েব ও নেটিভ অ্যাপ:** কোনো কেন্দ্রীয় সার্ভার, প্রক্সি বা ডেটাবেস নেই। Android-এ Google ক্লাউড অটো-ব্যাকআপও বন্ধ (`allowBackup="false"`)। সব ডাউনলোড একটি একীভূত ফোল্ডারে (`Downloads/OMARVIO/`) সংরক্ষিত থাকে।
 - **Web/PWA স্যান্ডবক্স সীমাবদ্ধতার স্বচ্ছ ঘোষণা:** আপনার ফোনের বা পিসির প্রচলিত ব্রাউজারের ভেতর চলার কারণে Web/PWA ভার্সনে নেটওয়ার্ক-লেভেল অ্যাড/ট্র্যাকার ব্লকিং, ফিঙ্গারপ্রিন্টিং সুরক্ষা, রিডাইরেক্ট/বাউন্স ট্র্যাকিং ব্লকিং, স্ক্রিপ্ট ব্লকিং, থার্ড-পার্টি স্টোরেজ আইসোলেশন, মিক্সড-কনটেন্ট ব্লকিং এবং লাইভ ট্র্যাকিং ডিটেকশন কাজ করে না। এগুলো কেবল **Android, Windows এবং Linux** নেটিভ অ্যাপে কার্যকর।
